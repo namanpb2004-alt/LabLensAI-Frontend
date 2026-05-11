@@ -1,0 +1,47 @@
+.badge-v2 {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.3rem 0.7rem;
+  border-radius: 20px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.badge-v2-icon {
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.badge-v2-high {
+  background: rgba(251, 113, 133, 0.15);
+  color: #ff4d4d;
+  border: 1px solid rgba(251, 113, 133, 0.4);
+  box-shadow: 0 0 12px rgba(255, 77, 77, 0.2);
+}
+
+.badge-v2-low {
+  background: rgba(125, 211, 252, 0.12);
+  color: #33ccff;
+  border: 1px solid rgba(125, 211, 252, 0.35);
+  box-shadow: 0 0 12px rgba(51, 204, 255, 0.2);
+}
+
+.badge-v2-normal {
+  background: rgba(74, 222, 128, 0.12);
+  color: #00ff85;
+  border: 1px solid rgba(74, 222, 128, 0.35);
+  box-shadow: 0 0 12px rgba(0, 255, 133, 0.1);
+}
+
+.badge-v2-unk {
+  background: rgba(148, 163, 184, 0.12);
+  color: #94a3b8;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+}

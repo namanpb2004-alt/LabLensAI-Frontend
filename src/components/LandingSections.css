@@ -1,0 +1,285 @@
+/* ── Landing Sections (Scrollable content below auth) ───────────────── */
+
+.landing-sections {
+  width: 100%;
+  background: transparent;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  z-index: 5;
+}
+
+.ls-section {
+  padding: 6rem 5%;
+  position: relative;
+}
+
+.ls-alt {
+  background: rgba(10, 12, 16, 0.5);
+  border-top: 1px solid rgba(255, 255, 255, 0.02);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.02);
+}
+
+.ls-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.ls-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.ls-header h2 {
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  margin: 0 0 1rem;
+  background: linear-gradient(135deg, #fff, #aaa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.ls-header p {
+  font-size: 1.1rem;
+  color: rgba(245, 245, 245, 0.6);
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Specific wrappers */
+.ls-features-wrapper .auth-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.ls-features-wrapper .auth-features li {
+  background: rgba(17, 19, 24, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  padding: 1.5rem;
+  flex-direction: column;
+  align-items: flex-start;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.ls-features-wrapper .auth-features li:hover {
+  background: rgba(17, 19, 24, 0.9);
+  transform: translateY(-4px);
+}
+
+.ls-features-wrapper .auth-feature-icon {
+  margin-bottom: 1rem;
+}
+
+/* Grids */
+.ls-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.ls-card {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  padding: 2rem;
+  position: relative;
+  overflow: hidden;
+  transition: border-color 0.2s;
+}
+
+.ls-card:hover {
+  border-color: rgba(0, 229, 255, 0.3);
+}
+
+.ls-step {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(0, 229, 255, 0.1);
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+  border: 1px solid rgba(0, 229, 255, 0.2);
+}
+
+.ls-card h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0 0 1rem;
+  color: #fff;
+}
+
+.ls-card p {
+  font-size: 0.95rem;
+  color: rgba(245, 245, 245, 0.6);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Split layout */
+.ls-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.ls-text h2 {
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  margin: 0 0 1.5rem;
+}
+
+.ls-text p {
+  font-size: 1.05rem;
+  color: rgba(245, 245, 245, 0.7);
+  line-height: 1.7;
+  margin: 0 0 1.5rem;
+}
+
+.ls-image-placeholder {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+  max-width: 400px;
+  margin: 0 auto;
+  border-radius: 50%;
+  border: 1px dashed rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ls-glow-orb {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 60%;
+  height: 60%;
+  background: radial-gradient(circle, rgba(0, 229, 255, 0.2) 0%, transparent 70%);
+  filter: blur(20px);
+}
+
+/* Pricing Grid */
+.ls-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.ls-price-card {
+  background: rgba(17, 19, 24, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 3rem 2rem;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.ls-premium {
+  background: rgba(10, 15, 25, 0.8);
+  border-color: rgba(0, 229, 255, 0.4);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4), 0 0 40px rgba(0, 229, 255, 0.1) inset;
+}
+
+.ls-premium-badge {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(135deg, #00d4e8, var(--primary));
+  color: #000;
+  padding: 0.25rem 1rem;
+  border-radius: 100px;
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  box-shadow: 0 4px 12px rgba(0, 229, 255, 0.3);
+}
+
+.ls-price-card h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin: 0 0 1rem;
+  color: rgba(245, 245, 245, 0.8);
+}
+
+.ls-price {
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  margin-bottom: 2rem;
+  color: #fff;
+}
+
+.ls-month {
+  font-size: 1rem;
+  font-weight: 500;
+  color: rgba(245, 245, 245, 0.4);
+  letter-spacing: 0;
+}
+
+.ls-price-features {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 2.5rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.ls-price-features li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.95rem;
+  color: rgba(245, 245, 245, 0.7);
+}
+
+.ls-check {
+  color: var(--accent-green);
+  font-weight: 800;
+}
+
+.ls-price-card .btn {
+  width: 100%;
+}
+
+.ls-footer {
+  padding: 2rem 5%;
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  font-size: 0.85rem;
+  color: rgba(245, 245, 245, 0.4);
+}
+
+@media (max-width: 900px) {
+  .ls-split {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 3rem;
+  }
+  
+  .ls-text h2 {
+    margin-bottom: 1rem;
+  }
+}
