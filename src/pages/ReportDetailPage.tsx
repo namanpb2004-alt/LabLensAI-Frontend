@@ -447,9 +447,9 @@ export function ReportDetailPage() {
         .action-btn { border-radius: 100px; padding: 0.6rem 1.5rem; font-size: 0.9rem; }
 
         /* Layout Grid */
-        .report-layout { display: grid; grid-template-columns: 1fr 380px; gap: 2.5rem; align-items: start; position: relative; }
+        .report-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(320px, 380px); gap: 2.5rem; align-items: start; position: relative; }
         .main-col { min-width: 0; padding-right: 1rem; }
-        .side-col { position: sticky; top: 0; z-index: 100; height: calc(100vh - 6rem); width: 380px; }
+        .side-col { position: sticky; top: 1.5rem; align-self: start; z-index: 1; height: calc(100vh - 6rem); width: 100%; max-width: 380px; }
 
         /* Summary Card */
         .summary-card { padding: 2.5rem; border-radius: 24px; margin-bottom: 3rem; }
@@ -535,8 +535,8 @@ export function ReportDetailPage() {
         .mobile-view-wrapper { display: none; }
         @media (max-width: 1250px) {
           .report-layout { grid-template-columns: 1fr; gap: 2rem; }
-          .side-col { position: static; height: auto; }
-          .chat-panel { height: 600px; }
+          .side-col { position: static; height: auto; width: 100%; max-width: none; }
+          .chat-panel { height: 600px; width: 100%; }
         }
         @media (max-width: 768px) {
           .report-title { font-size: 1.8rem; }
